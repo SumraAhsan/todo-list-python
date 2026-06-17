@@ -20,3 +20,15 @@ focused on mastering data management through lists.
 
 ## How to run
 Make sure Python is installed, then run:
+
+    python todo.py
+
+## What I learned
+Before building databases, you have to understand how to store
+multiple items in a single variable. This project taught me exactly that.
+A Python list is not just a list — it is the primitive structure
+of every database ever built.
+
+## Tech Stack
+- Language: Python 3
+- Interface: Command Line
